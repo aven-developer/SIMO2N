@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SEC-O2SN — Sistem Informasi O2SN Provinsi</title>
+    
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="Sistem Informasi Elektronik Cabang Olimpiade Olahraga Siswa Nasional (SEC-O2SN) tingkat Provinsi. Pendaftaran, verifikasi, penjurian, dan rekapitulasi data O2SN terintegrasi." />
+    <meta name="keywords" content="O2SN, Olimpiade Olahraga Siswa Nasional, SEC-O2SN, Sistem Informasi Olahraga, Pendidikan, Olahraga Siswa" />
+    <meta name="robots" content="index, follow" />
+    <meta name="author" content="Dinas Pendidikan Provinsi" />
+    <meta name="google-site-verification" content="cmoJ9YnMhOhNnzWN5I-kJ8QtjW2hvXpSBoDorXkQ_Wo" />
+    <link rel="canonical" href="https://sec-o2sn.online" />
+
+    <!-- Open Graph (Facebook/WhatsApp/LinkedIn) -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://sec-o2sn.online" />
+    <meta property="og:title" content="SEC-O2SN — Sistem Informasi O2SN Provinsi" />
+    <meta property="og:description" content="Pendaftaran, verifikasi, penjurian, dan rekapitulasi data O2SN tingkat Provinsi terintegrasi secara online." />
+    <meta property="og:site_name" content="SEC-O2SN" />
+    
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="SEC-O2SN — Sistem Informasi O2SN Provinsi" />
+    <meta name="twitter:description" content="Pendaftaran, verifikasi, penjurian, dan rekapitulasi data O2SN tingkat Provinsi terintegrasi." />
+  </head>
+  <body>
+    <div id="root"></div>
+    <script>
+      (function () {
+        function showFatal(label, err, extra) {
+          var root = document.getElementById("root");
+          if (!root || root.childNodes.length > 0) return;
+          var msg = err && (err.stack || err.message) ? (err.stack || err.message) : String(err || "Unknown error");
+          if (extra) msg += "\n" + extra;
+          root.innerHTML = '<div style="padding:24px;margin:20px;border-radius:10px;background:#FDF3F3;border:1px solid #F5C6C6;color:#B91C1C;font-family:system-ui,sans-serif;font-size:13px"><div style="font-weight:800;font-size:15px;margin-bottom:8px">' + label + '</div><pre style="white-space:pre-wrap;word-break:break-word;margin:0">' + msg.replace(/</g, "&lt;") + '</pre></div>';
+        }
+        window.addEventListener("error", function (e) {
+          var loc = e.filename ? ("File: " + e.filename + ":" + e.lineno + ":" + e.colno) : "";
+          showFatal("Runtime Error (sebelum React render)", e.error || e.message, loc);
+        });
+        window.addEventListener("unhandledrejection", function (e) { showFatal("Unhandled Promise Rejection", e.reason); });
+      })();
+    </script>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>

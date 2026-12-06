@@ -1,0 +1,114 @@
+* {
+  box-sizing: border-box;
+}
+
+html, body, #root {
+  margin: 0;
+  padding: 0;
+  min-height: 100%;
+}
+
+body {
+  -webkit-font-smoothing: antialiased;
+}
+/* Responsive Utilities */
+.app-container {
+  display: flex;
+  min-height: 100vh;
+  flex-direction: row;
+}
+
+.app-sidebar {
+  width: 220px;
+  display: flex;
+  flex-direction: column;
+  transition: all 0.3s ease;
+}
+
+.app-main {
+  flex: 1;
+  padding: 28px 34px;
+  overflow-y: auto;
+}
+
+/* Data Tables */
+.table-responsive {
+  width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+.table-responsive table {
+  min-width: 600px;
+}
+
+/* Card Grid */
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+}
+
+@media (max-width: 768px) {
+  .app-container {
+    flex-direction: column !important;
+  }
+  
+  .app-sidebar {
+    width: 100% !important;
+    height: auto !important;
+    padding: 16px !important;
+  }
+  
+  .app-sidebar nav {
+    flex-direction: row !important;
+    overflow-x: auto !important;
+    padding-bottom: 8px !important;
+    gap: 8px !important;
+  }
+  
+  .app-sidebar nav button {
+    white-space: nowrap !important;
+    padding: 8px 12px !important;
+  }
+  
+  .sidebar-footer {
+    display: none !important;
+  }
+
+  .app-main {
+    padding: 16px !important;
+  }
+
+  h1 {
+    font-size: 20px !important;
+  }
+  h2 {
+    font-size: 18px !important;
+  }
+}
+
+@media (max-width: 768px) {
+  /* Global Layout Overrides for Mobile */
+  
+  /* Force all grids to be single column */
+  div[style*="grid-template-columns"] {
+    grid-template-columns: 1fr !important;
+  }
+  
+  /* Force tables to be horizontally scrollable */
+  table {
+    display: block;
+    max-width: 100%;
+    overflow-x: auto;
+    white-space: nowrap;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  /* Stack main flex rows */
+  div[style*="justify-content: space-between"] {
+    flex-direction: column !important;
+    align-items: flex-start !important;
+    gap: 12px !important;
+  }
+}

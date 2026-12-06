@@ -1,0 +1,33 @@
+# Environment & secrets
+.env
+.env.*
+!.env.example
+production.env
+firebase-credentials.json
+*.pem
+*.key
+
+# Dependencies & build outputs
+node_modules/
+dist/
+dist_check/
+*.exe
+*.exe~
+*.tar.gz
+server
+server_new
+add_cabang_linux
+seed_aspek_linux
+
+# Runtime uploads, dumps & logs
+uploads/
+*.log
+*.pid
+*.csv
+*.xlsx
+peserta_db.json
+token.txt
+
+# OS & editor
+.DS_Store
+Thumbs.db
