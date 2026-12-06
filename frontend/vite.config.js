@@ -8,6 +8,7 @@ const projectRoot = fs.realpathSync(path.dirname(fileURLToPath(import.meta.url))
 
 export default defineConfig({
   root: projectRoot,
+  base: process.env.VITE_BASE_PATH || "/",
   plugins: [react()],
   server: {
     port: 5173,
